@@ -1,0 +1,11 @@
+{
+    "_comment": "Channel reputation scores (0.0 to 1.0). Add your Telegram channel names or WhatsApp group names here. Higher = more trustworthy.",
+    "channels": {
+        "Kenya Land Deals Official": 0.9,
+        "Property Kenya Verified": 0.85,
+        "Nairobi Real Estate": 0.7,
+        "Land For Sale Kenya": 0.6,
+        "Plots and Properties": 0.5
+    },
+    "default_score": 0.4
+}
