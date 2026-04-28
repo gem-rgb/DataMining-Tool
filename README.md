@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Land Price Data Collection System
 
 A comprehensive system for collecting, processing, and analyzing land price data from **Telegram channels** and **WhatsApp group exports** using NLP, multi-factor scoring, and geocoding.
@@ -107,3 +108,6 @@ score = 0.30 × relevance
 | `geocoder.py` | GPS coordinates via static map + Nominatim API |
 | `nlp_extractor.py` | Optional spaCy NLP enhancement |
 | `channel_ratings.json` | Configurable channel trust scores |
+=======
+# DataMining-Tool
+>>>>>>> fa49cad677d8495c50dc93b19eca98c3ed5f317c
