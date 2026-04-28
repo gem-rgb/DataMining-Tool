@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+HEAD
 # Land Price Data Collection System
 
 A comprehensive system for collecting, processing, and analyzing land price data from **Telegram channels** and **WhatsApp group exports** using NLP, multi-factor scoring, and geocoding.
